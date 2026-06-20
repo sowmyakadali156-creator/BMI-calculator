@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+    <h1>BMI Calculator</h1>
+
+    <!-- Height Unit Option -->
+    <select id="unit" onchange="changeUnit()">
+    <option value="feet">Feet & Inches</option>
+    <option value="inches">Only Inches</option>
+</select>
+
+<input type="number" id="weight" placeholder="Enter Weight (kg)">
+
+<div id="feetSection">
+    <input type="number" id="feet" placeholder="Height (feet)">
+    <input type="number" id="inches" placeholder="Height (inches)">
+</div>
+
+<div id="inchesSection" style="display:none;">
+    <input type="number" id="totalInches" placeholder="Enter Height (inches)">
+</div>
+
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<div id="result"></div>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
